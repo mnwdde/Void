@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Център Гуми – гумаджийница във Велико Търново</title>
+<meta name="description" content="Изберете размера на гумата си и получете цена. Смяна, баланс, ремонт и диагностика във Велико Търново.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;600;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e3e5e3;--ink:#0f1420;--muted:#4f5663;--line:#c3c7c6;--card:#f1f2f0;--accent:#2437ff;--block:#2437ff;--on-block:#fff;
+  --head:'Geologica','Arial Black',system-ui,sans-serif;--body:'Onest',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1118;--ink:#e7e9ec;--muted:#9aa1ad;--line:#262b36;--card:#161a23;--accent:#7787ff;--block:#1b2bd0}}
+:root[data-theme="dark"]{--bg:#0e1118;--ink:#e7e9ec;--muted:#9aa1ad;--line:#262b36;--card:#161a23;--accent:#7787ff;--block:#1b2bd0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+
+header{position:absolute;inset:0 0 auto;z-index:5;padding-top:1.3rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font:800 1.05rem/1 var(--head);letter-spacing:-.02em;text-decoration:none}
+.logo i{font-style:normal;color:var(--accent)}
+.call{font-weight:600;font-size:.95rem;text-decoration:none;padding:.65rem 1.1rem;border:1.5px solid var(--ink);border-radius:999px;transition:background .2s,color .2s}
+.call:hover{background:var(--ink);color:var(--bg)}
+
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:7rem 0 4rem}
+h1{font:800 clamp(2.5rem,6.2vw,5.4rem)/.98 var(--head);letter-spacing:-.045em;margin:0 0 1.3rem}
+.lead{color:var(--muted);max-width:38ch;margin:0 0 2rem;font-size:1.12rem}
+.cfg{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:1.4rem 1.5rem 1.6rem;max-width:520px}
+.spec{font:300 clamp(2.2rem,5vw,3.6rem)/1 var(--head);letter-spacing:-.04em;margin:0 0 1.1rem;display:flex;align-items:baseline;gap:.05em;font-variant-numeric:tabular-nums}
+.spec b{font-weight:800;display:inline-block;min-width:1ch}
+.spec b.tick{animation:tick .35s ease}
+@keyframes tick{from{transform:translateY(.28em);opacity:0}to{transform:none;opacity:1}}
+.sel{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-bottom:1.2rem}
+.sel label{display:grid;gap:.25rem;font-size:.82rem;color:var(--muted);font-weight:500}
+select,input,textarea{font:500 1rem var(--body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:.8rem .9rem;min-height:50px;width:100%;transition:border-color .2s}
+select:focus,input:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 30%,transparent)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 1.7rem;border-radius:999px;font:600 1rem var(--body);text-decoration:none;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:transform .2s,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.fill:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+.tirebox{position:relative;aspect-ratio:1;width:min(100%,560px);justify-self:center}
+.tirebox svg{width:100%;height:100%;display:block;animation:spin 40s linear infinite;color:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sw{position:absolute;left:50%;bottom:-.4rem;transform:translateX(-50%);font-size:.85rem;color:var(--muted);background:var(--bg);padding:.2rem .8rem;border-radius:99px;white-space:nowrap}
+
+.block{background:var(--block);color:var(--on-block);padding:clamp(4rem,9vw,7.5rem) 0}
+h2{font:800 clamp(1.9rem,4.6vw,3.4rem)/1.04 var(--head);letter-spacing:-.04em;margin:0 0 3rem;max-width:16ch}
+.row{display:grid;grid-template-columns:1.1fr 1.4fr auto;gap:2rem;align-items:center;padding:1.9rem 0;border-top:1px solid rgba(255,255,255,.28);text-decoration:none;color:inherit;transition:padding .3s}
+.row:last-child{border-bottom:1px solid rgba(255,255,255,.28)}
+.row h3{font:600 clamp(1.3rem,2.6vw,2rem)/1.1 var(--head);letter-spacing:-.03em;margin:0}
+.row p{margin:0;opacity:.82;max-width:44ch}
+.row .go{width:52px;height:52px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;transition:background .25s,color .25s,transform .25s}
+.row:hover{padding-left:1rem}
+.row:hover .go{background:#fff;color:var(--block);transform:rotate(-45deg)}
+@media (max-width:760px){.row{grid-template-columns:1fr auto;gap:.6rem 1rem}.row p{grid-column:1/2}.row .go{grid-row:1/3;grid-column:2}}
+
+.sec{padding:clamp(4rem,9vw,7rem) 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;counter-reset:s}
+.steps div{border-top:2px solid var(--ink);padding-top:1.2rem;counter-increment:s}
+.steps div::before{content:counter(s);display:block;font:300 3.4rem/1 var(--head);letter-spacing:-.05em;color:var(--accent);margin-bottom:.8rem}
+.steps h3{font:600 1.2rem var(--head);letter-spacing:-.02em;margin:0 0 .4rem}
+.steps p{margin:0;color:var(--muted)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+
+.read{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.mark{font:300 clamp(2.6rem,7vw,5.4rem)/1 var(--head);letter-spacing:-.05em;margin:0 0 1.6rem}.mark b{font-weight:800}
+.parts{list-style:none;margin:0;padding:0}.parts li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:.9rem 0;border-top:1px solid var(--line)}.parts li:last-child{border-bottom:1px solid var(--line)}.parts strong{font:600 1.15rem var(--head);color:var(--accent);letter-spacing:-.02em}.parts span{color:var(--muted)}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(2rem,6vw,5rem)}.tip{padding:1.3rem 0;border-top:1.5px solid var(--ink)}.tip h3{font:600 1.15rem var(--head);letter-spacing:-.02em;margin:0 0 .4rem}.tip p{margin:0;color:var(--muted)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1.2rem 0;font:600 1.1rem var(--head);letter-spacing:-.02em}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-weight:300;font-size:1.6rem;line-height:1;transition:transform .25s}details[open] summary::after{transform:rotate(45deg)}details p{margin:0 0 1.3rem;color:var(--muted);max-width:60ch}
+@media (max-width:860px){.read,.tips{grid-template-columns:1fr}}
+.qg{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+@media (max-width:860px){.qg{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr;padding-top:6rem}.tirebox{width:min(78%,380px);order:-1;margin-top:1rem}}
+form{display:grid;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(1.3rem,3vw,2rem)}
+form label{display:grid;gap:.35rem;font-weight:600;font-size:.9rem}
+textarea{min-height:100px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:520px){.two{grid-template-columns:1fr}.sel{grid-template-columns:1fr 1fr 1fr;gap:.5rem}}
+.note{margin:0;font-size:.85rem;color:var(--muted)}
+
+.contact .big{font:800 clamp(2rem,7vw,5.2rem)/1 var(--head);letter-spacing:-.05em;margin:0 0 1.5rem;word-break:break-word}
+.contact .big a{text-decoration:none}
+.contact .big a:hover{color:var(--accent)}
+address{font-style:normal;color:var(--muted);margin:0 0 2rem}
+footer{padding:1.6rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+.in1,.in2,.in3{opacity:0;transform:translateY(16px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.in2{animation-delay:.12s}.in3{animation-delay:.26s}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tirebox svg,.spec b.tick{animation:none}.in1,.in2,.in3{opacity:1;transform:none;animation:none}html{scroll-behavior:auto}.btn:hover,.row:hover .go{transform:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet"><style id="zp">
+h1,h2,h3,.logo{font-family:'Oswald',sans-serif!important}
+.hero{background-image:linear-gradient(rgba(10,10,12,.82),rgba(190,20,30,.45)),url(https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80)!important;background-size:cover!important;background-position:center!important}
+button,.btn,a.btn,[class*=cta]{border-radius:2px!important}
+.zp-g{padding:56px 6vw;background:inherit}.zp-g h2{margin:0 0 18px;font-size:clamp(24px,3.4vw,38px);border-left:5px solid #ff3b30;padding-left:14px}
+.zp-g div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.zp-g img{width:100%;height:260px;object-fit:cover;border-radius:2px;display:block;background:#ff3b3033}
+.zp-g img:first-child{grid-column:span 2}@media(max-width:620px){.zp-g img:first-child{grid-column:auto}}
+</style></head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Център Гуми – начало">ЦЕНТЪР<i>/</i>ГУМИ</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 class="in1">Гумите ви. По размер. С ясна цена.</h1>
+        <p class="lead in2">Изберете размера от джантата на колата си. Ще ви върнем оферта и свободен час във Велико Търново.</p>
+        <div class="cfg in3">
+          <p class="spec" aria-live="polite"><b id="sw">205</b>/<b id="sp">55</b>&nbsp;R<b id="sr">16</b></p>
+          <div class="sel">
+            <label>Ширина<select id="w" aria-label="Ширина"></select></label>
+            <label>Профил<select id="p" aria-label="Профил"></select></label>
+            <label>Джанта<select id="r" aria-label="Диаметър на джантата"></select></label>
+          </div>
+          <div class="btns">
+            <a class="btn fill" href="#cena">Поискай цена</a>
+            <a class="btn ghost" href="#cena" data-topic="Запазване на час">Запази час</a>
+          </div>
+        </div>
+      </div>
+      <div class="tirebox" aria-hidden="true">
+        <svg id="tire" viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="178" stroke="currentColor" stroke-width="40" stroke-dasharray="15.8 7.49"/>
+          <circle cx="200" cy="200" r="154" stroke="currentColor" stroke-width="4"/>
+          <circle id="rim" cx="200" cy="200" r="100" stroke="var(--accent)" stroke-width="10"/>
+          <g id="spokes" stroke="var(--accent)" stroke-width="9" stroke-linecap="round"></g>
+          <circle cx="200" cy="200" r="16" fill="var(--bg)" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="sw" id="swh"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="uslugi">
+    <div class="wrap">
+      <h2>Колелата ви в добри ръце</h2>
+      <a class="row" href="#cena" data-topic="Диагностика">
+        <h3>Диагностика</h3>
+        <p>Проверяваме гуми, джанти и ходова част и казваме ясно какво е спешно и какво може да изчака.</p>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="row" href="#cena" data-topic="Ремонт и обслужване">
+        <h3>Ремонти и обслужване</h3>
+        <p>Смяна, баланс, ремонт на спукана гума и сезонно обслужване. Без излишни добавки.</p>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="row" href="#cena" data-topic="Цена за нови гуми">
+        <h3>Бързо запитване за цена</h3>
+        <p>Изпратете размера и марката на колата. Отговаряме с оферта по телефон или имейл.</p>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2>Три стъпки до готово</h2>
+      <div class="steps">
+        <div><h3>Изпращате размера</h3><p>Чрез формата или по телефон. Отнема минута.</p></div>
+        <div><h3>Получавате оферта</h3><p>Връщаме цена и най-ранния свободен час.</p></div>
+        <div><h3>Идвате в сервиза</h3><p>Обслужваме колата ви на уговорения час.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="info" style="padding-top:0">
+    <div class="wrap read">
+      <div>
+        <h2>Как се чете размерът на гумата</h2>
+        <p class="mark"><b>205</b>/<b>55</b> R<b>16</b></p>
+        <p class="lead" style="margin:0">Размерът е отпечатан на страницата на гумата. След него често има индекс за товар и скорост, например 91V.</p>
+      </div>
+      <ul class="parts">
+        <li><strong>205</strong><span>Ширина на гумата в милиметри.</span></li>
+        <li><strong>55</strong><span>Височина на страницата като процент от ширината.</span></li>
+        <li><strong>R16</strong><span>Диаметър на джантата в инчове. R означава радиална конструкция.</span></li>
+        <li><strong>91V</strong><span>Индекс на товароносимост и максимална скорост.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <h2>Кога е време за нови гуми</h2>
+      <div class="tips">
+        <div class="tip"><h3>Сезонът се сменя</h3><p>Като обща практика зимните гуми се слагат, когато температурите трайно паднат под 7°C. Летните се връщат напролет.</p></div>
+        <div class="tip"><h3>Протекторът е изтънял</h3><p>Минималната дълбочина на протектора по закон е 1,6 мм. За зимни гуми в зимни условия изискването е 4 мм. Проверете актуалните правила.</p></div>
+        <div class="tip"><h3>Гумата е стара</h3><p>На страницата има DOT код. Последните четири цифри са седмицата и годината на производство. Гуми над 6 години е добре да се проверяват редовно.</p></div>
+        <div class="tip"><h3>Колата ви подсказва</h3><p>Вибрации на волана, неравномерно износване, цепнатини или подутини по страницата и постоянно спадане на налягането са причина да ни посетите.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <h2>Често задавани въпроси</h2>
+      <details><summary>Какво да нося, когато искам цена?</summary><p>Достатъчен е размерът от страницата на гумата, например 205/55 R16. Ако не го намирате, кажете ни марката, модела и годината на автомобила.</p></details>
+      <details><summary>Трябва ли баланс след смяна на гумите?</summary><p>Да. Балансът се прави при монтаж на нови гуми, за да няма вибрации при движение и да не се износват неравномерно.</p></details>
+      <details><summary>Колко време отнема обслужването?</summary><p>Зависи от колата и от услугата. При запитване ви казваме приблизително време и най-ранния свободен час.</p></details>
+      <details><summary>Колко често да проверявам налягането?</summary><p>Поне веднъж месечно и преди дълъг път, при студени гуми. Стойностите са в ръководството на автомобила или на стикера на вратата.</p></details>
+      <details><summary>Мога ли да поискам само диагностика?</summary><p>Да. Изберете „Диагностика“ във формата за запитване и опишете какво забелязвате.</p></details>
+    </div>
+  </section>
+
+  <section class="sec" id="cena" style="padding-top:0">
+    <div class="wrap qg">
+      <div>
+        <h2>Изпратете запитване</h2>
+        <p class="lead" style="margin:0">Размерът от конфигуратора се попълва автоматично. Ако е спешно, обадете се директно.</p>
+      </div>
+      <form id="f">
+        <div class="two">
+          <label>Име<input name="name" autocomplete="name" required></label>
+          <label>Телефон<input name="phone" type="tel" autocomplete="tel" required></label>
+        </div>
+        <div class="two">
+          <label>Услуга
+            <select name="topic" id="topic">
+              <option>Запазване на час</option><option>Цена за нови гуми</option><option>Смяна и баланс</option><option>Ремонт и обслужване</option><option>Диагностика</option>
+            </select>
+          </label>
+          <label>Размер на гумата<input name="size" id="size" value="205/55 R16"></label>
+        </div>
+        <label>Съобщение<textarea name="msg" placeholder="Марка и модел на автомобила"></textarea></label>
+        <button class="btn fill" type="submit">Изпрати запитване</button>
+        <p class="note">Ще се отвори имейл приложението ви с готово съобщение.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec contact" id="kontakt" style="padding-top:0">
+    <div class="wrap">
+      <address>Индустриална зона, ул. „Далга лъка“<br>5008 Велико Търново</address>
+      <div class="btns">
+        <a class="btn fill" href="mailto:mnwdde@gmail.com">Изпрати запитване</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="zp-g"><h2>В сервиза</h2><div><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></div></section><footer><div class="wrap"><span>© 2026 Център Гуми</span><span>Концептуално демо</span></div></footer>
+
+<script>
+(function(){
+  var W=[155,165,175,185,195,205,215,225,235,245,255,265],P=[30,35,40,45,50,55,60,65,70],R=[14,15,16,17,18,19,20,21];
+  var S={w:205,p:55,r:16},$=function(i){return document.getElementById(i)};
+  function fill(id,arr,v){var s=$(id);arr.forEach(function(x){var o=document.createElement('option');o.value=x;o.textContent=x;if(x===v)o.selected=true;s.appendChild(o)})}
+  fill('w',W,205);fill('p',P,55);fill('r',R,16);
+  var cur=.643,raf;
+  function ratio(){var sw=S.w*S.p/100/25.4;return S.r/(S.r+2*sw)}
+  function draw(k){
+    var rr=154*k,g=$('spokes'),h='';
+    $('rim').setAttribute('r',rr);
+    for(var i=0;i<5;i++){var a=i*72*Math.PI/180-Math.PI/2;
+      h+='<line x1="'+(200+22*Math.cos(a))+'" y1="'+(200+22*Math.sin(a))+'" x2="'+(200+(rr-8)*Math.cos(a))+'" y2="'+(200+(rr-8)*Math.sin(a))+'"/>'}
+    g.innerHTML=h;
+  }
+  function update(ch){
+    ['w','p','r'].forEach(function(k){S[k]=+$(k).value});
+    var m={w:'sw',p:'sp',r:'sr'};
+    Object.keys(m).forEach(function(k){var e=$(m[k]);if(e.textContent!=S[k]||k===ch){if(e.textContent!=S[k]){e.textContent=S[k];e.classList.remove('tick');void e.offsetWidth;e.classList.add('tick')}}});
+    var swh=Math.round(S.w*S.p/100);
+    $('swh').textContent='Височина на страницата '+swh+' мм';
+    $('size').value=S.w+'/'+S.p+' R'+S.r;
+    var to=ratio(),from=cur,t0=null;cancelAnimationFrame(raf);
+    (function step(t){if(!t0)t0=t;var q=Math.min((t-t0)/450,1),e=1-Math.pow(1-q,3);cur=from+(to-from)*e;draw(cur);if(q<1)raf=requestAnimationFrame(step)})(performance.now());
+  }
+  ['w','p','r'].forEach(function(k){$(k).addEventListener('change',function(){update(k)})});
+  update();
+  document.querySelectorAll('[data-topic]').forEach(function(a){a.addEventListener('click',function(){
+    var v=a.getAttribute('data-topic'),s=$('topic');for(var i=0;i<s.options.length;i++){if(s.options[i].text===v)s.selectedIndex=i}})});
+  $('f').addEventListener('submit',function(ev){
+    ev.preventDefault();var d=new FormData(ev.target);
+    var b='Име: '+d.get('name')+'\nТелефон: '+d.get('phone')+'\nУслуга: '+d.get('topic')+'\nРазмер: '+d.get('size')+'\n\n'+(d.get('msg')||'');
+    location.href='mailto:mnwdde@gmail.com?subject='+encodeURIComponent('Запитване: '+d.get('topic'))+'&body='+encodeURIComponent(b);
+  });
+})();
+</script>
+<div style="position:fixed;left:10px;bottom:10px;z-index:2147483000;font:700 11px/1 system-ui,sans-serif;background:rgba(8,10,15,.88);color:#c8ff3d;padding:7px 11px;border-radius:999px;pointer-events:none;letter-spacing:.04em">Демо концепция · NIKO-ART</div></body>
+</html>
